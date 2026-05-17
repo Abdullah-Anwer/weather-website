@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="back-card">
+            <div class="icon1"><i class="fa-regular fa-sun" style="color: rgb(226, 226, 226)"></i></div>
+            <div class="grade">
+                <h1>37</h1><sup>&degC</sup>
+            </div>
+            <div class="temp-bar">
+                <p>-20°C</p>
+                <div id="tempBar"></div>
+                <p>50°C</p>
+            </div>
+            <div class="location">
+                <i class="fa-solid fa-location-dot" style="color: rgb(192, 192, 192);"></i>
+                <p>Karachi,PK</p>
+            </div>
+            <div class="mist">
+                <p>| Mist</p>
+            </div>
+            <div class="mist-cards">
+                <div class="mists"><i>💧</i>
+                    <h1>27%</h1>
+                    <p>HUMIDITY</p>
+                </div>
+                <div class="mists"><i>💨</i>
+                    <h1>32.4 km/h</h1>
+                    <p>WIND</p>
+                </div>
+                <div class="mists"><i>🌡️</i>
+                    <h1>49°C
+                    </h1>
+                    <p>FEELS LIKE</p>
+                </div>
+            </div>
+            <div class="mist-cardsRow2">
+                <div class="mistsr2"><p>SUN</p>
+                    <p>☀️</p>
+                    <p>29°</p>
+                </div>
+                <div class="mistsr2"><p>MON</p>
+                    <i>🌧️</i>
+                    <p>29°</p>
+                </div>
+                <div class="mistsr2"><p>FRI</p>
+                    <i>☀️</i>
+                    <p>30°</p>
+                </div>
+                <div class="mistsr2"><p>SAT</p>
+                    <i>☀️</i>
+                    <p>34°</p>
+                </div>
+            </div>
+            
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="card1">
+            <h1>Weather Wise</h1>
+            <div class="search">
+                <i class="fa-solid location1 fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                <input type="text" placeholder="Enter Your City Name">
+                <button id="btn" onclick="getWeather();">Search</button>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+    <script src="countryName.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
